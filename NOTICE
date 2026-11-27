@@ -1,0 +1,5 @@
+png-squeeze entry notice
+
+vendor/png.mjs and vendor/scale.mjs are from the png-squeeze-01-run-20261127 kit,
+copyright EZO Labs Inc. and licensed under the MIT License (see LICENSE).
+The entry's own main.ts adds the deterministic multi-strategy zlib search and form choice.
